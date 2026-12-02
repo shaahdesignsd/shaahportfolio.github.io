@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shahan Ali | SHAAH DESIGN</title>
+<meta name="description" content="Portfolio of Shahan Ali, graphic and visual communication designer with a UI/UX specialization.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Hanken+Grotesk:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#fff;--fg:#000;--mute:#6b6b6b;--line:#e4e4e4;--soft:#f2f2f2;--d:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;--b:"Hanken Grotesk","Helvetica Neue",Arial,sans-serif;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#000;--fg:#fff;--mute:#8c8c8c;--line:#262626;--soft:#121212;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#000;--fg:#fff;--mute:#8c8c8c;--line:#262626;--soft:#121212;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 76px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 17px/1.65 var(--b);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+[hidden]{display:none!important}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--fg);outline-offset:3px}
+.w{max-width:1200px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:var(--bg)}
+.bar{display:flex;justify-content:space-between;align-items:center;height:68px;gap:16px}
+.me{display:flex;align-items:center;gap:10px;font:600 17px var(--d);letter-spacing:-.01em;text-decoration:none}
+.me i,.btn i{width:32px;height:32px;border-radius:50%;background:var(--fg);color:var(--bg);display:grid;place-items:center;font:700 12px var(--d);font-style:normal;flex:none}
+nav{display:none;gap:30px}
+@media(min-width:760px){nav{display:flex}}
+nav a{text-decoration:none;font-weight:500;font-size:15px;color:var(--mute);transition:color .2s}
+nav a:hover{color:var(--fg)}
+h1,h2,h3{font-family:var(--d);margin:0;letter-spacing:-.035em;line-height:1.05}
+.btn{display:inline-flex;align-items:center;gap:12px;padding:13px 22px;border:1.5px solid var(--fg);border-radius:999px;font:600 15px/1.2 var(--b);color:var(--fg);background:none;text-decoration:none;cursor:pointer;transition:background .2s,color .2s,opacity .2s}
+.btn:hover{background:var(--fg);color:var(--bg)}
+.btn.p{background:var(--fg);color:var(--bg)}
+.btn.p:hover{opacity:.82}
+.btn.sm{padding:10px 18px}
+.btn.av{padding:6px 22px 6px 6px}
+.btn.p i{background:var(--bg);color:var(--fg)}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+.hero{text-align:center;padding:9vh 22px 10vh}
+.badge{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:999px;padding:7px 16px;font-size:14px;font-weight:500}
+.badge i{width:8px;height:8px;border-radius:50%;background:#22c55e}
+.name{font-weight:700;font-size:clamp(2.8rem,8.4vw,6.6rem);line-height:.96;letter-spacing:-.05em;max-width:14ch;margin:26px auto;overflow:hidden;padding-bottom:.08em}
+.name span{display:block;animation:up 1s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{transform:translateY(105%)}to{transform:none}}
+.lead{color:var(--mute);max-width:54ch;margin:0 auto 32px;font-size:1.1rem}
+.lead b{color:var(--fg);font-weight:600}
+.stats{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:56px}
+.stats div{border:1px solid var(--line);border-radius:16px;padding:16px 26px;color:var(--mute);font-size:14px;min-width:150px}
+.stats b{display:block;font:700 1.9rem var(--d);letter-spacing:-.03em;color:var(--fg)}
+section{padding:88px 0;border-top:1px solid var(--line)}
+h2{font-weight:700;font-size:clamp(2.1rem,5.4vw,3.8rem);margin-bottom:20px;max-width:18ch}
+.sub{color:var(--mute);max-width:52ch;margin:0 0 48px}
+.grid{display:grid;gap:48px 22px;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr))}
+.card{display:block;text-decoration:none}
+.cm{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:16px}
+.cm h3{font-weight:600;font-size:1.4rem}
+.cm span{color:var(--mute);font-size:15px}
+.v{margin:4px 0 0;font-size:15px;font-weight:500;text-decoration:underline;text-underline-offset:4px}
+.t{position:relative;overflow:hidden;aspect-ratio:4/3;border-radius:14px;background:var(--soft);display:flex;align-items:flex-end;padding:24px;font:700 clamp(1.8rem,4vw,2.8rem)/1 var(--d);letter-spacing:-.04em;transition:transform .35s}
+.t::after{content:"";position:absolute;right:-12%;top:-28%;width:62%;aspect-ratio:1;border:1.5px solid currentColor;border-radius:50%;opacity:.14}
+a.card:hover .t{transform:scale(.985)}
+.t span{position:relative}
+.t.dash{background:none;border:1.5px dashed var(--line);color:var(--mute)}
+.t.dash::after{display:none}
+.q p{font:600 clamp(1.5rem,3.6vw,2.6rem)/1.2 var(--d);letter-spacing:-.03em;max-width:28ch;margin:0 0 20px}
+.q span{color:var(--mute)}
+h4{font:600 1.1rem var(--d);margin:44px 0 16px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}
+.chips li{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:999px;padding:8px 8px 8px 8px;font-size:15px}
+.chips b{width:30px;height:30px;border-radius:50%;background:var(--fg);color:var(--bg);display:grid;place-items:center;font:700 12px var(--d)}
+.chips li{padding-right:16px}
+.plain{margin:0;padding:0;list-style:none}
+.plain li{padding:12px 0;border-bottom:1px solid var(--line);break-inside:avoid}
+@media(min-width:700px){.cols{columns:2;column-gap:48px}}
+.about{display:grid;gap:48px}
+@media(min-width:860px){.about{grid-template-columns:5fr 7fr;gap:72px}.contact{grid-template-columns:1fr 1fr;gap:72px}}
+.pic{aspect-ratio:3/4;background:var(--soft);border-radius:14px;display:grid;place-items:center;font:700 7rem var(--d);letter-spacing:-.06em}
+.who{margin:18px 0 0;font:600 1.3rem var(--d)}
+.who span{display:block;font:400 16px var(--b);color:var(--mute)}
+.about p{max-width:58ch;margin:0 0 20px}
+.hist>div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.hist span{color:var(--mute);font-size:15px}
+details{border-bottom:1px solid var(--line);max-width:820px}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;padding:22px 0;font:600 1.15rem var(--d)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.5rem;line-height:1}
+details[open] summary::after{content:"\2212"}
+details p{margin:0 0 22px;color:var(--mute);max-width:62ch}
+h2.big{font-size:clamp(2.6rem,7vw,5.6rem);max-width:13ch;margin-bottom:56px}
+.contact{display:grid;gap:56px}
+dl{margin:0 0 28px}
+dl>div{display:grid;grid-template-columns:minmax(90px,1fr) 3fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+dt{color:var(--mute);font-size:15px}
+dd{margin:0}
+dd a{margin-right:16px}
+form{display:grid;gap:6px;align-content:start}
+input,textarea{width:100%;font:inherit;color:var(--fg);background:transparent;border:0;border-bottom:1.5px solid var(--line);padding:14px 0;border-radius:0;resize:vertical}
+input:focus,textarea:focus{outline:none;border-color:var(--fg)}
+::placeholder{color:var(--mute)}
+form .btn{justify-self:start;margin-top:18px}
+.note{font-size:14px;color:var(--mute);margin:10px 0 0}
+footer{padding:28px 0 0;overflow:hidden}
+.fl{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;color:var(--mute);font-size:15px;border-top:1px solid var(--line);padding-top:24px}
+.mark{font:700 clamp(5rem,27vw,24rem)/.78 var(--d);letter-spacing:-.065em;margin:5vw 0 0;text-align:center;user-select:none}
+.back{display:inline-block;margin:40px 0 28px;color:var(--mute);text-decoration:none;font-size:15px}
+.back:hover{color:var(--fg)}
+#proj h1{font-weight:700;font-size:clamp(3rem,11vw,9rem);letter-spacing:-.05em;line-height:.9;margin-bottom:20px}
+#proj .lead{margin:0;text-align:left;max-width:30ch;color:var(--fg)}
+#proj .t{aspect-ratio:16/8;margin:48px 0 8px;font-size:clamp(2.4rem,8vw,6rem);padding:32px}
+.pn{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;padding:40px 0 96px}
+:root{--ac:#4f46ff}
+::selection{background:var(--ac);color:#fff}
+nav a,dd a{padding-bottom:3px;background:linear-gradient(var(--ac),var(--ac)) 0 100%/0 2px no-repeat;transition:background-size .3s,color .2s}
+nav a:hover,dd a:hover{background-size:100% 2px;color:var(--fg)}
+.btn{transition:background .2s,color .2s,border-color .2s,transform .25s cubic-bezier(.2,.8,.2,1)}
+.btn:hover,.btn.p:hover{background:var(--ac);border-color:var(--ac);color:#fff;opacity:1}
+.t{transition:transform .35s,background .35s,color .35s}
+.t::before{content:"";position:absolute;inset:0;background:radial-gradient(280px circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.3),transparent 70%);opacity:0;transition:opacity .3s}
+a.card:hover .t::before{opacity:1}
+a.card:hover .t:not([style]){background:var(--ac);color:#fff}
+.v{transition:color .2s}
+a.card:hover .v{color:var(--ac)}
+.stats div,.chips li{transition:border-color .25s,transform .25s}
+.stats div:hover,.chips li:hover{border-color:var(--ac);transform:translateY(-3px)}
+summary:hover,.hist>div:hover b{color:var(--ac)}
+details[open] summary::after{color:var(--ac)}
+input:focus,textarea:focus{border-color:var(--ac)}
+.mark{transition:color .4s}
+.mark:hover{color:var(--ac)}
+.mq{display:flex;overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 0}
+.mq>div{display:flex;flex:none;animation:mq 30s linear infinite}
+.mq:hover>div{animation-play-state:paused}
+.mq span{font:600 clamp(1.4rem,3vw,2.2rem) var(--d);letter-spacing:-.03em;padding:0 28px;white-space:nowrap;transition:color .2s}
+.mq span:hover{color:var(--ac)}
+.mq span::after{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--ac);margin-left:56px}
+@keyframes mq{to{transform:translateX(-100%)}}
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1);transition-delay:var(--dl,0s)}
+.js .rv.in{opacity:1;transform:none}
+.ring{position:fixed;left:0;top:0;width:38px;height:38px;margin:-19px 0 0 -19px;border:1.5px solid #fff;border-radius:50%;pointer-events:none;z-index:99;mix-blend-mode:difference;display:grid;place-items:center;font:600 12px var(--b);color:#000;opacity:0;transition:width .25s,height .25s,margin .25s,background .25s,opacity .3s}
+.ring.h{width:60px;height:60px;margin:-30px 0 0 -30px}
+.ring.on{width:88px;height:88px;margin:-44px 0 0 -44px;background:#fff}
+.glow{position:fixed;left:0;top:0;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--ac) 22%,transparent),transparent 65%);pointer-events:none;z-index:-1}
+@media(hover:none),(pointer:coarse){.ring,.glow{display:none}}
+.steps{display:grid;gap:12px;margin-bottom:12px}
+.steps div{border:1px solid var(--line);border-radius:16px;padding:26px;color:var(--mute)}
+.steps b{display:block;font:600 1.3rem var(--d);color:var(--fg);margin-bottom:6px}
+.plans{display:grid;gap:12px}
+.plan{border:1px solid var(--line);border-radius:16px;padding:32px;display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.plan h3{font-weight:600;font-size:1.6rem}
+.plan p{margin:0;color:var(--mute);max-width:40ch}
+.pr{font:700 2.2rem var(--d);letter-spacing:-.03em}
+.plan ul{margin:0 0 10px;padding:0;list-style:none;width:100%}
+.plan li{padding:9px 0;border-top:1px solid var(--line);font-size:16px}
+.steps div:hover,.plan:hover{border-color:var(--ac)}
+@media(min-width:760px){.steps{grid-template-columns:repeat(3,1fr)}.plans{grid-template-columns:1fr 1fr}}
+.cta .w{display:flex;flex-direction:column;align-items:center;text-align:center}
+.cta h2{max-width:16ch}
+.cta .sub{margin-bottom:28px}
+.ci{width:64px;height:64px;border-radius:50%;background:var(--fg);color:var(--bg);display:grid;place-items:center;font:700 20px var(--d);font-style:normal;margin-bottom:24px}
+.cy{display:inline-block;color:var(--ac);transition:opacity .3s,transform .3s}
+.cy.o{opacity:0;transform:translateY(.3em)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style>
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body id="top">
+<header><div class="w bar"><a class="me" href="#top"><i>SA</i>Shahan Ali</a><nav><a href="#work">Work</a><a href="#services">Services</a><a href="#about">About</a><a href="#process">Process</a><a href="#faq">FAQ</a></nav><a class="btn p sm" href="#contact">Contact</a></div></header>
+
+<main id="home">
+<div class="w hero">
+<span class="badge"><i></i>Open to freelance, internships and collaborations</span>
+<h1 class="name"><span>Design that gives every brand a clear identity.</span></h1>
+<p class="lead"><b>Brand identity, packaging, editorial and UI/UX design.</b> I help businesses, startups and studios build visual systems that are consistent, memorable and easy to use.</p>
+<a class="btn p av" id="enq" href="#contact"><i>SA</i>Enquire about a project</a>
+<div class="stats"><div><b>2022</b>Freelancing since</div><div><b>6</b>Featured projects</div><div><b>2nd</b>INNOTEK 2025, Creative Design</div></div>
+</div>
+
+<div class="mq" aria-hidden="true"><div><span>Brand identity</span><span>Logo design</span><span>Packaging</span><span>Editorial</span><span>Social media</span><span>UI/UX design</span><span>Prototyping</span><span>Creative direction</span></div></div>
+
+<section id="work"><div class="w">
+<h2>Selected work</h2>
+<p class="sub">Brand identity and design for logistics, furniture, luxury jewellery, architecture and sports technology.</p>
+<div class="grid" id="grid"></div>
+</div></section>
+
+<section class="q"><div class="w">
+<p>Khelix, a sports talent discovery platform, placed <b>1st runner-up in Creative Design</b> at INNOTEK 2025 among 100+ participating ideas.</p>
+<span>INNOTEK 2025, Lovely Professional University</span>
+</div></section>
+
+<section id="services"><div class="w">
+<h2>Services that give your brand a strong start.</h2>
+<h4>What I design</h4>
+<ul class="plain cols"><li>Brand identity and visual identity systems</li><li>Logo design and development</li><li>Brand guidelines and applications</li><li>Packaging design</li><li>Business cards and stationery</li><li>Social media creatives and campaigns</li><li>Marketing and promotional materials</li><li>Editorial and print design</li><li>UI and UX design</li><li>Wireframing and prototyping</li><li>Website and mobile app interfaces</li><li>Creative direction</li></ul>
+<h4>Tools I use</h4>
+<ul class="chips"><li><b>Ps</b>Photoshop</li><li><b>Ai</b>Illustrator</li><li><b>Fg</b>Figma</li><li><b>Id</b>InDesign</li><li><b>Lr</b>Lightroom</li><li><b>Ae</b>After Effects</li><li><b>Xd</b>Adobe XD</li></ul>
+</div></section>
+
+<section id="about"><div class="w">
+<h2>Designing with care for every detail.</h2>
+<div class="about">
+<div><div class="pic" aria-hidden="true">SA</div><p class="who">Shahan Ali<span>Graphic and Visual Communication Designer</span></p></div>
+<div>
+<p><b>I turn ideas into thoughtful, functional and distinctive design.</b> I started exploring graphic design in 2022 and was drawn to visual storytelling, branding and building meaningful visual identities.</p>
+<p><b>I pay close attention to typography, composition and hierarchy,</b> and to colour systems, logo construction and consistency. I keep things simple so they are easy to understand and use.</p>
+<p><b>I work from Kerala, India, and I am studying in Punjab.</b> As SHAAH DESIGN I have worked with clients in logistics, furniture, luxury jewellery, hospitality and technology.</p>
+<h4>My history</h4>
+<div class="hist"><div><b>SHAAH DESIGN</b><span>Founder and independent graphic designer</span><span>2022 to now</span></div><div><b>Lovely Professional University</b><span>B.Sc. Design, Graphic Design (UI/UX). Minor in Conceptual Art</span><span>2024 to 2027</span></div><div><b>INNOTEK 2025</b><span>1st runner-up, Creative Design, for Khelix</span><span>2025</span></div></div>
+</div>
+</div>
+</div></section>
+
+<section id="process"><div class="w">
+<h2>Simple process. Standout designs.</h2>
+<p class="sub">Tell me what you need and we agree the scope before I start.</p>
+<div class="steps"><div><b>Enquire</b>Send an email or the form with your project details.</div><div><b>Discuss</b>We talk through your goals, your audience and what you need.</div><div><b>Receive</b>You get your finished design files.</div></div>
+<div class="plans">
+<div class="plan"><h3>Freelance project</h3><p>One-off design work with a clearly defined scope, delivered remotely.</p><b class="pr">On request</b><ul><li>Brand identity and logo design</li><li>Packaging, print and stationery</li><li>UI/UX and website interfaces</li></ul><a class="btn p" href="mailto:shaahdesingsd@gmail.com?subject=Quote%20request">Get a quote</a></div>
+<div class="plan"><h3>Collaboration or internship</h3><p>Open to branding collaborations, internships and full-time opportunities.</p><b class="pr">Let’s talk</b><ul><li>Studios, agencies and startups</li><li>Branding and visual communication</li><li>Creative direction</li></ul><a class="btn" href="mailto:shaahdesingsd@gmail.com?subject=Collaboration">Get in touch</a></div>
+</div>
+</div></section>
+
+<section id="faq"><div class="w">
+<h2>Your questions answered.</h2>
+<details><summary>What services do you offer?</summary><p>Brand identity, logo design, packaging, stationery, social media and marketing materials, editorial and print design, and UI/UX design including wireframes, prototypes and interfaces for websites and apps.</p></details>
+<details><summary>Do you work remotely?</summary><p>Yes. I am open to remote freelance projects, branding collaborations, internships and other creative opportunities.</p></details>
+<details><summary>Where are you based?</summary><p>I am from Kerala, India, and currently studying in Punjab, India.</p></details>
+<details><summary>Which tools do you use?</summary><p>Photoshop, Illustrator, Figma, InDesign, Lightroom, After Effects and Adobe XD.</p></details>
+<details><summary>How do I start a project?</summary><p>Email me or use the form below. Tell me what you are building, who it is for and when you need it, and I will reply by email.</p></details>
+</div></section>
+
+<section class="cta"><div class="w"><i class="ci">SA</i><h2>Still not sure? Send me a message.</h2><p class="sub">Tell me a little about your project and I will reply by email with the next step.</p><a class="btn p" href="mailto:shaahdesingsd@gmail.com?subject=Project%20enquiry">Email me</a></div></section>
+
+<section id="contact"><div class="w">
+<h2 class="big">Let’s <span class="cy">design</span> incredible work together.</h2>
+<div class="contact">
+<div>
+<dl>
+<div><dt>Email</dt><dd>shaahdesingsd@gmail.com</dd></div>
+<div><dt>Social</dt><dd><a href="https://www.behance.net/shaahINdesign" target="_blank" rel="noopener">Behance</a><a href="https://www.instagram.com/shaah.design" target="_blank" rel="noopener">Instagram</a></dd></div>
+<div><dt>Menu</dt><dd><a href="#work">Work</a><a href="#services">Services</a><a href="#about">About</a><a href="#process">Process</a><a href="#faq">FAQ</a></dd></div>
+</dl>
+<div class="row"><a class="btn p" href="mailto:shaahdesingsd@gmail.com?subject=Project%20enquiry">Email me</a><button class="btn" id="copy" type="button">Copy email</button></div>
+</div>
+<form id="f">
+<input name="n" placeholder="Your name" autocomplete="name" required>
+<input name="e" type="email" placeholder="Your email" autocomplete="email" required>
+<textarea name="m" rows="5" placeholder="About your project" required></textarea>
+<button class="btn p" type="submit">Send enquiry</button>
+<p class="note">This opens a ready-to-send message in your email app.</p>
+</form>
+</div>
+</div></section>
+</main>
+
+<main id="proj" hidden></main>
+
+<footer><div class="w"><div class="fl"><span>© 2026 Shahan Ali</span><a href="#top">Back to top</a></div><div class="mark" aria-hidden="true">SHAAH</div></div></footer>
+
+<script>
+const E="shaahdesingsd@gmail.com";
+const P=[
+{id:"alf-express",n:"ALF Express",cat:"Branding / Print",ind:"International logistics and import/export",work:"Logo design, brand identity, stationery, promotional materials and print applications",dir:"Corporate, professional and international",c:["#1B3FCB","#0B1F5C"]},
+{id:"ora",n:"ORA",cat:"Branding",ind:"Furniture and interiors",work:"Brand identity and visual communication",dir:"Premium, contemporary and minimal",note:"A furniture brand exporting from China to Kerala, India."},
+{id:"ifaa-gold-diamonds",n:"IFAA Gold & Diamonds",cat:"Branding / Visual design",ind:"Luxury jewellery",work:"Branding and visual design",dir:"Elegant, sophisticated and premium"},
+{id:"v-sourcify",n:"V Sourcify",cat:"Branding / Corporate",ind:"Logistics and sourcing",work:"Brand identity and corporate visual communication",dir:"Professional, structured and modern"},
+{id:"khelix",n:"Khelix / ShaahSport",cat:"UI/UX / Product concept",ind:"Sports technology",work:"Product concept, UX research, user flows, interface design and prototyping",dir:"Connecting athletes with scouts, clubs and academies",note:"A self-initiated, academic startup concept. 1st runner-up in Creative Design at INNOTEK 2025."},
+{id:"forme-kochi",n:"FORME Kochi",cat:"Branding / Visual communication",ind:"Architecture, interiors and research",work:"Branding and visual communication",dir:"Minimal, architectural and editorial"}
+];
+const $=s=>document.querySelector(s);
+const tile=(p,x)=>`<div class="t ${x||""}"${p.c?` style="background:linear-gradient(135deg,${p.c[1]},${p.c[0]});color:#fff"`:""}><span>${p.n}</span></div>`;
+$("#grid").innerHTML=P.map(p=>`<a class="card" href="#${p.id}">${tile(p)}<div class="cm"><h3>${p.n}</h3><span>${p.cat}</span></div><p class="v">View project</p></a>`).join("")+`<div class="card"><div class="t dash"><span>Next case study</span></div><div class="cm"><h3>More on the way</h3></div></div>`;
+function proj(p){
+const i=P.indexOf(p),nx=P[(i+1)%P.length],pv=P[(i+P.length-1)%P.length];
+const r=[["Industry",p.ind],["Services",p.work],["Direction",p.dir]];
+if(p.c)r.push(["Colours",p.c.join(" and ")]);
+if(p.note)r.push(["About",p.note]);
+$("#proj").innerHTML=`<div class="w"><a class="back" href="#work">Back to selected work</a><h1>${p.n}</h1><p class="lead">${p.dir}</p>${tile(p)}<dl style="margin-top:28px">${r.map(x=>`<div><dt>${x[0]}</dt><dd>${x[1]}</dd></div>`).join("")}</dl><p style="color:var(--mute)">The full case study, process and mockups are coming soon.</p><div class="row"><a class="btn p" href="mailto:${E}?subject=${encodeURIComponent("Enquiry about "+p.n)}">Enquire about a project</a></div><div class="pn"><a class="btn" href="#${pv.id}">${pv.n}</a><a class="btn" href="#${nx.id}">${nx.n}</a></div></div>`;
+document.title=p.n+" | SHAAH DESIGN";
+}
+function route(){
+const h=location.hash.slice(1),p=P.find(x=>x.id===h);
+$("#home").hidden=!!p;$("#proj").hidden=!p;
+if(p){proj(p);window.scrollTo(0,0)}
+else{document.title="Shahan Ali | SHAAH DESIGN";const e=h&&document.getElementById(h);e?e.scrollIntoView():window.scrollTo(0,0)}
+}
+addEventListener("hashchange",route);route();
+$("#enq").addEventListener("click",()=>setTimeout(()=>$("#f input").focus({preventScroll:true}),600));
+$("#copy").addEventListener("click",async e=>{
+const b=e.currentTarget;let ok=false;
+try{await navigator.clipboard.writeText(E);ok=true}catch(x){
+try{const t=document.createElement("textarea");t.value=E;document.body.appendChild(t);t.select();ok=document.execCommand("copy");t.remove()}catch(y){}}
+b.textContent=ok?"Copied":"Select the email above";setTimeout(()=>b.textContent="Copy email",2200);
+});
+$("#f").addEventListener("submit",e=>{
+e.preventDefault();const d=new FormData(e.target);
+const a=document.createElement("a");
+a.href="mailto:"+E+"?subject="+encodeURIComponent("Project enquiry from "+d.get("n"))+"&body="+encodeURIComponent(d.get("m")+"\n\n"+d.get("n")+"\n"+d.get("e"));
+document.body.appendChild(a);a.click();a.remove();
+});
+(()=>{
+const fine=matchMedia("(hover:hover) and (pointer:fine)").matches,rm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll("section h2,.card,.about>div,details,.contact>*,.stats div,.steps div,.plan,.cta .w>*").forEach((e,i)=>{e.style.setProperty("--dl",(i%3)*.08+"s");e.classList.add("rv");io.observe(e)});
+const m=$(".mq");m.append(m.firstElementChild.cloneNode(true));
+const cy=$(".cy"),W=["design","build","create"];let wi=0;setInterval(()=>{cy.classList.add("o");setTimeout(()=>{cy.textContent=W[++wi%3];cy.classList.remove("o")},300)},2400);
+if(!fine)return;
+const r=document.createElement("div"),g=document.createElement("div");r.className="ring";g.className="glow";document.body.append(g,r);
+let x=innerWidth/2,y=innerHeight/2,rx=x,ry=y,gx=x,gy=y;
+(function loop(){rx+=(x-rx)*.18;ry+=(y-ry)*.18;gx+=(x-gx)*.06;gy+=(y-gy)*.06;r.style.transform=`translate(${rx}px,${ry}px)`;g.style.transform=`translate(${gx-260}px,${gy-260}px)`;requestAnimationFrame(loop)})();
+document.documentElement.addEventListener("mouseleave",()=>r.style.opacity=0);
+document.addEventListener("pointerover",e=>{
+const c=e.target.closest("a.card"),a=e.target.closest("a,button,summary,input,textarea");
+r.classList.toggle("on",!!c);r.classList.toggle("h",!!a&&!c);r.textContent=c?"View":"";
+});
+document.addEventListener("pointermove",e=>{
+x=e.clientX;y=e.clientY;r.style.opacity=1;
+if(rm)return;
+const c=e.target.closest("a.card"),b=e.target.closest(".btn");
+if(c){const t=c.querySelector(".t"),k=t.getBoundingClientRect(),px=(e.clientX-k.left)/k.width,py=(e.clientY-k.top)/k.height;t.style.setProperty("--mx",px*100+"%");t.style.setProperty("--my",py*100+"%");t.style.transform=`perspective(900px) rotateY(${(px-.5)*7}deg) rotateX(${(.5-py)*7}deg) scale(.985)`}
+if(b){const k=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-k.left-k.width/2)*.2}px,${(e.clientY-k.top-k.height/2)*.3}px)`}
+});
+document.addEventListener("pointerout",e=>{
+const c=e.target.closest("a.card"),b=e.target.closest(".btn");
+if(c&&!c.contains(e.relatedTarget))c.querySelector(".t").style.transform="";
+if(b&&!b.contains(e.relatedTarget))b.style.transform="";
+});
+})();
+</script>
+</body>
+</html>
